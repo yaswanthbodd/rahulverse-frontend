@@ -536,24 +536,117 @@ export default function HomePage() {
       </section>
 
       {/* FOOTER */}
-      <footer className="border-t border-[var(--border)] bg-[var(--surface)] px-5 py-10">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 sm:flex-row">
-          <Link href="/" className="flex items-center gap-2">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--accent)] font-black text-black">
-              R
+      <footer className="border-t border-[var(--border)] bg-[var(--surface)]">
+        <div className="mx-auto max-w-7xl px-5 py-12 lg:px-8">
+
+          {/* Footer Top */}
+          <div className="grid gap-12 lg:grid-cols-[1.2fr_2fr]">
+
+            {/* Brand */}
+            <div className="max-w-md">
+              <Link href="/" className="inline-flex items-center gap-3">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[var(--accent)] text-lg font-black text-black">
+                  R
+                </div>
+
+                <span className="text-xl font-extrabold tracking-tight">
+                  Rahul<span className="text-[var(--accent)]">Verse</span>
+                </span>
+              </Link>
+
+              <p className="mt-5 max-w-sm text-sm leading-7 text-[var(--text-secondary)]">
+                A universe for KL Rahul fans and cricket lovers.
+                Share your passion, express your opinions, celebrate
+                the game and connect with fans who live and breathe cricket.
+              </p>
+
+              <p className="mt-5 text-sm font-medium text-[var(--text-secondary)]">
+                Made with ❤️ for KL Rahul fans and cricket lovers.
+              </p>
             </div>
-            <span className="text-lg font-extrabold">
-              Rahul<span className="text-[var(--accent)]">Verse</span>
-            </span>
-          </Link>
 
-          <p className="text-center text-sm text-[var(--text-muted)]">
-            Built with passion for cricket and its fans.
-          </p>
+            {/* Footer Links */}
+            <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
 
-          <p className="text-sm text-[var(--text-muted)]">
-            © 2026 RahulVerse. All rights reserved.
-          </p>
+              {/* Platform */}
+              <div>
+                <h3 className="mb-5 text-xs font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
+                  Platform
+                </h3>
+
+                <div className="flex flex-col gap-3">
+                  <Link href="/about" className="text-sm text-[var(--text-secondary)] transition hover:text-[var(--accent)]">
+                    About
+                  </Link>
+
+                  <Link href="/help" className="text-sm text-[var(--text-secondary)] transition hover:text-[var(--accent)]">
+                    Help Center
+                  </Link>
+
+                  <Link href="/faq" className="text-sm text-[var(--text-secondary)] transition hover:text-[var(--accent)]">
+                    FAQ
+                  </Link>
+
+                  <Link href="/contact" className="text-sm text-[var(--text-secondary)] transition hover:text-[var(--accent)]">
+                    Contact
+                  </Link>
+                </div>
+              </div>
+
+              {/* Community */}
+              <div>
+                <h3 className="mb-5 text-xs font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
+                  Community
+                </h3>
+
+                <div className="flex flex-col gap-3">
+                  <Link href="/community-guidelines" className="text-sm text-[var(--text-secondary)] transition hover:text-[var(--accent)]">
+                    Community Guidelines
+                  </Link>
+
+                  <Link href="/report" className="text-sm text-[var(--text-secondary)] transition hover:text-[var(--accent)]">
+                    Report
+                  </Link>
+                </div>
+              </div>
+
+              {/* Legal */}
+              <div>
+                <h3 className="mb-5 text-xs font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
+                  Legal
+                </h3>
+
+                <div className="flex flex-col gap-3">
+                  <Link href="/privacy" className="text-sm text-[var(--text-secondary)] transition hover:text-[var(--accent)]">
+                    Privacy Policy
+                  </Link>
+
+                  <Link href="/terms" className="text-sm text-[var(--text-secondary)] transition hover:text-[var(--accent)]">
+                    Terms of Service
+                  </Link>
+
+                  <Link href="/cookies" className="text-sm text-[var(--text-secondary)] transition hover:text-[var(--accent)]">
+                    Cookie Policy
+                  </Link>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          {/* Footer Bottom */}
+          <div className="mt-10 flex flex-col gap-4 border-t border-[var(--border)] pt-6 sm:flex-row sm:items-center sm:justify-between">
+
+            <p className="text-xs text-[var(--text-muted)]">
+              © {new Date().getFullYear()} RahulVerse. All rights reserved.
+            </p>
+
+            <p className="text-xs text-[var(--text-muted)]">
+              Made for KLR fans ❤️
+            </p>
+
+          </div>
+
         </div>
       </footer>
     </main>
