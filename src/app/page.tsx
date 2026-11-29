@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
@@ -77,18 +77,11 @@ export default function HomePage() {
     }
   }, [loading, isAuthenticated, router]);
 
-  if (loading || isAuthenticated) {
-    return (
-      <main className="flex min-h-screen items-center justify-center bg-[var(--background)]">
-        <div className="flex flex-col items-center gap-3">
-          <div className="h-10 w-10 animate-spin rounded-full border-4 border-[var(--accent)] border-t-transparent" />
-          <p className="text-sm text-[var(--text-secondary)]">
-            Loading RahulVerse...
-          </p>
-        </div>
-      </main>
-    );
-  }
+  const [currentYear, setCurrentYear] = useState(2026);
+
+  useEffect(() => {
+    setCurrentYear(new Date().getFullYear());
+  }, []);
 
   return (
     <main className="overflow-hidden bg-[var(--background)] text-[var(--text-primary)]">
@@ -638,7 +631,7 @@ export default function HomePage() {
           <div className="mt-10 flex flex-col gap-4 border-t border-[var(--border)] pt-6 sm:flex-row sm:items-center sm:justify-between">
 
             <p className="text-xs text-[var(--text-muted)]">
-              © {new Date().getFullYear()} RahulVerse. All rights reserved.
+              © {currentYear} RahulVerse. All rights reserved.
             </p>
 
             <p className="text-xs text-[var(--text-muted)]">
